@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__
+results/
+results_*/
+**/results/
+**/results_*/
